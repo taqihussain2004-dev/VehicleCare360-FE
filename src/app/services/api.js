@@ -11,7 +11,7 @@
 import axios from 'axios';
 
 // Base configuration for axios
-const API_BASE_URL = '/api';
+const API_BASE_URL = import.meta.env.VITE_API_URL || '/api';
 
 /**
  * Create an axios instance with default configuration
